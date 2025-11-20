@@ -14,7 +14,7 @@ function startTimer() {
     time--;
     timeEl.textContent = time;
 
-    if (time === 10) {
+    if (time === 10000) {
       timeEl.classList.add("lower");
     }
 
